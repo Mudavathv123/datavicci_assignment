@@ -1,70 +1,147 @@
-# Getting Started with Create React App
+# NZHC UMF MGO - React Project
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A responsive React application implementing a modern UI/UX design with nested checkbox functionality.
 
-## Available Scripts
+## 🚀 Features
 
-In the project directory, you can run:
+### Task 1: Responsive Layout Implementation
+- **Mobile-first responsive design** with breakpoints at 768px and 1024px
+- **Navigation bar** with hamburger menu for mobile devices
+- **Hero section** with gradient backgrounds and responsive grid layout
+- **Features section** with adaptive grid (1 column mobile → 2 columns tablet → 4 columns desktop)
+- **Modern UI components** with hover effects and smooth transitions
+- **Accessibility features** including keyboard navigation and focus management
 
-### `npm start`
+### Task 2: Nested Checkbox Component
+- **Select All functionality** - checks/unchecks all categories and items
+- **Parent category checkboxes** with automatic child selection
+- **Indeterminate state** for parent categories when some children are selected
+- **Real-time status updates** showing current selection state
+- **Tree-like data structure** managing nested levels efficiently
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠️ Tech Stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **React 18** - Modern React with hooks
+- **CSS3** - Custom responsive styling with Flexbox and Grid
+- **Mobile-first approach** - Responsive design starting from mobile devices
+- **Accessibility** - WCAG compliant with proper contrast and keyboard navigation
 
-### `npm test`
+## 📱 Responsive Breakpoints
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Mobile**: < 768px (single column layout)
+- **Tablet**: 768px - 1023px (2-column grid for features)
+- **Desktop**: ≥ 1024px (multi-column layouts)
 
-### `npm run build`
+## 🎯 Checkbox Logic
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Select All Behavior
+- ✅ **Checked**: All categories and items are selected
+- ❌ **Unchecked**: All categories and items are deselected
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Parent Category Behavior
+- ✅ **Checked**: All child items are selected
+- ❌ **Unchecked**: All child items are deselected
+- ⚠️ **Indeterminate**: Some (but not all) child items are selected
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Child Item Behavior
+- Automatically updates parent category state
+- Maintains proper indeterminate states
+- Propagates changes upward through the hierarchy
 
-### `npm run eject`
+## 🚀 Getting Started
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Prerequisites
+- Node.js (version 14 or higher)
+- npm or yarn package manager
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Installation
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd datavicci_assignment
+   ```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-## Learn More
+3. **Start the development server**
+   ```bash
+   npm start
+   ```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+4. **Open your browser**
+   Navigate to [http://localhost:3000](http://localhost:3000)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Available Scripts
 
-### Code Splitting
+- `npm start` - Runs the app in development mode
+- `npm run build` - Builds the app for production
+- `npm test` - Launches the test runner
+- `npm run eject` - Ejects from Create React App (one-way operation)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🧪 Testing the Checkbox Component
 
-### Analyzing the Bundle Size
+1. **Select All Test**
+   - Check "Select All" → Verify all items are selected
+   - Uncheck "Select All" → Verify all items are deselected
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+2. **Parent Category Test**
+   - Check "Fruits" → Verify all fruits are selected
+   - Uncheck "Fruits" → Verify all fruits are deselected
 
-### Making a Progressive Web App
+3. **Mixed Selection Test**
+   - Select some fruits (e.g., Apple & Banana)
+   - Verify "Fruits" shows indeterminate state (⚠️)
+   - Select remaining fruits → Verify "Fruits" becomes fully checked
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+4. **Status Display**
+   - Monitor the status section at the bottom
+   - Verify real-time updates as you interact with checkboxes
 
-### Advanced Configuration
+## 🎨 Design Features
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- **Gradient backgrounds** with modern color schemes
+- **Smooth animations** and hover effects
+- **Card-based layouts** with subtle shadows
+- **Consistent spacing** using CSS Grid and Flexbox
+- **Typography hierarchy** with proper font weights and sizes
 
-### Deployment
+## ♿ Accessibility Features
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- **Keyboard navigation** support
+- **Focus management** with visible outlines
+- **Semantic HTML** structure
+- **ARIA labels** and proper form associations
+- **High contrast mode** support
+- **Reduced motion** preferences respected
 
-### `npm run build` fails to minify
+## 📱 Mobile Experience
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- **Touch-friendly** button sizes
+- **Hamburger navigation** menu
+- **Optimized spacing** for small screens
+- **Responsive typography** scaling
+- **Gesture-friendly** interactions
+
+## 🔧 Customization
+
+The project uses CSS custom properties and modular components, making it easy to:
+- Change color schemes
+- Modify breakpoints
+- Adjust spacing and typography
+- Add new features and components
+
+## 📄 License
+
+This project is created for the Datavicci assignment and demonstrates modern React development practices with responsive design principles.
+
+## 🤝 Contributing
+
+Feel free to submit issues, feature requests, or pull requests to improve the project.
+
+---
+
+**Built with ❤️ using React and modern web technologies**
